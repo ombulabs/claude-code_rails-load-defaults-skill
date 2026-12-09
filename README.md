@@ -165,6 +165,7 @@ To add support for a new Rails version (e.g., 8.0):
 1. Add `rails-load-defaults/templates/new_framework_defaults_8_0.rb` — the initializer from Rails
 2. Add `rails-load-defaults/configs/8_0.yml` — config entries with tiers, lookup patterns, and decision trees
 3. Update the version references in `rails-load-defaults/SKILL.md`
+4. Bump `version` in `.claude-plugin/plugin.json` (a new Rails version is a minor bump) and move the `CHANGELOG.md` entries under the new version. CI fails the PR without the bump, and merging it releases the new version.
 
 The workflow logic in `SKILL.md` is version-agnostic, so no other changes are needed.
 
